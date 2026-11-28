@@ -1,6 +1,6 @@
 {
 	"name": "sub-store-node",
-	"version": "1.3.93",
+	"version": "1.3.94",
 	"private": true,
 	"license": "GPL-3.0",
 	"scripts": {
